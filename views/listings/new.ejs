@@ -2,7 +2,7 @@
 <body>
     <%- include('../partials/nav') %>
     <main>
-        <h1>New Listing</h1>
+        <h1>Edit Listing</h1>
         <form action="/listings" method="POST">
             <label for="streetAddress">Street Address</label>
             <input id="streetAddress" name="streetAddress" type="text" required>
@@ -19,7 +19,7 @@
             <label for="image">Image URL (optional)</label>
             <input id="image" name="image" type="text" placeholder="https://images.pexels.com/...">
 
-            <button type="submit">Create Listing</button>
+            <button type="submit">Save Changes</button>
         </form>
     </main>
 </body>
