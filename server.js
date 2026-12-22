@@ -62,12 +62,12 @@ app.delete('/listings/:listingId', isSignedIn, listingsCtrl.deleteListing)
 // Set the port from environment variable or default to 3000
 const port = process.env.PORT ? process.env.PORT : "3000"
 
-app.post('/listings', listingsCtrl.create)
 
 app.get('/*splat', (req, res) => {
-  res.render('error.ejs', { message: '404 Page Not Found' })
+  res.status(404).render('error.ejs', {
+    message: '404 Page Not Found'
+  })
 })
-
 
 app.listen(port, () => {
   console.log(`The express app is ready on port ${port}!`)

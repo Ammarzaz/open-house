@@ -35,7 +35,7 @@ const edit = async (req, res) => {
     if (!foundListing) {
         return res.render('error.ejs', { message: 'Listing not found.' })
     }
-    res.render('listings/edit.ejs', { listing: foundListing })
+    res.render('listings/edit.ejs', { foundListing })
 }
 const update = async (req, res) => {
     const foundListing = await Listing.findById(req.params.listingId)
